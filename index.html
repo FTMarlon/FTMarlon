@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meine Buchung</title>
+</head>
+<body>
+  <h1>Willkommen auf meiner Buchungsseite!</h1>
+
+  <!-- Beispiel Calendly Embed -->
+  <div id="calendly-widget"></div>
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript"></script>
+  <script type="text/javascript">
+    Calendly.initInlineWidget({
+      url: 'https://calendly.com/deinname', // deinen Link hier einfügen
+      parentElement: document.getElementById('calendly-widget'),
+      prefill: {},
+      utm: {}
+    });
+  </script>
+</body>
+</html>
